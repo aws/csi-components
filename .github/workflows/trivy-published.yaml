@@ -60,7 +60,7 @@ jobs:
         run: |
           wget https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64 -O /usr/local/bin/yq
           chmod +x /usr/local/bin/yq
-          make all-trivy
+          make all-trivy trivy/aws-ebs-csi-driver
 
       - name: Upload SARIF file
         uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
