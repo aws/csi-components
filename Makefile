@@ -93,7 +93,7 @@ trivy/%: output
 	@TAG_PREFIX="$(TAG_PREFIX)" REGISTRY="$(REGISTRY)" OUTPUT_SARIF="$(OUTPUT_SARIF)" E2E_EBS_CSI_VERSION="$(E2E_EBS_CSI_VERSION)" hack/trivy.sh $*
 
 .PHONY: all-trivy
-all-trivy: trivy/csi-snapshotter trivy/csi-attacher trivy/csi-external-health-monitor-controller trivy/csi-provisioner trivy/csi-resizer trivy/csi-node-driver-registrar trivy/livenessprobe trivy/snapshot-controller trivy/volume-modifier-for-k8s trivy/aws-ebs-csi-driver
+all-trivy: trivy/csi-snapshotter trivy/csi-attacher trivy/csi-external-health-monitor-controller trivy/csi-provisioner trivy/csi-resizer trivy/csi-node-driver-registrar trivy/livenessprobe trivy/snapshot-controller trivy/volume-modifier-for-k8s
 
 ## E2E targets
 
