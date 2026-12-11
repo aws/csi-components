@@ -39,21 +39,21 @@ COPY --from=builder /app/licenses/ /licenses/
 ENV GODEBUG=fips140=off
 ENTRYPOINT ["/$ENTRYPOINT"]
 
-FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:1809@sha256:13003564f90ad02c3e75f463cef9a2634fc52036c9ff41d291a53b5e7dab5eca AS windows-ltsc2019
+FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:1809@sha256:95d1a66e5402faa06540cfbf2591d0de68dbd6a41730d4dcea237b28613fc4da AS windows-ltsc2019
 COPY --from=builder /app/bin/$ENTRYPOINT /$ENTRYPOINT.exe
 COPY --from=builder /app/licenses/ /licenses/
 USER ContainerAdministrator
 ENV GODEBUG=fips140=off
 ENTRYPOINT ["/$ENTRYPOINT.exe"]
 
-FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:ltsc2022@sha256:d0823369e0f5d4f5a943c2ff3d4d1ff12ecef38f1ea8488ef785680ebfca4581 AS windows-ltsc2022
+FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:ltsc2022@sha256:501e10c794e4ea2a822b6ec94f7ea98709bafb836adcdd51f8a2dd4586ab74df AS windows-ltsc2022
 COPY --from=builder /app/bin/$ENTRYPOINT /$ENTRYPOINT.exe
 COPY --from=builder /app/licenses/ /licenses/
 USER ContainerAdministrator
 ENV GODEBUG=fips140=off
 ENTRYPOINT ["/$ENTRYPOINT.exe"]
 
-FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:ltsc2025@sha256:de7d5fb011ca4b9f1e924906839569bc8043d309248897325526302d887dcb4a AS windows-ltsc2025
+FROM public.ecr.aws/eks-distro-build-tooling/eks-distro-windows-base:ltsc2025@sha256:a50d9d186777fc2e2ab8456146083a6010840875a20dd73d60f1d7220545e813 AS windows-ltsc2025
 COPY --from=builder /app/bin/$ENTRYPOINT /$ENTRYPOINT.exe
 COPY --from=builder /app/licenses/ /licenses/
 USER ContainerAdministrator
