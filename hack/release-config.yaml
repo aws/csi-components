@@ -28,5 +28,5 @@ snapshot-controller:
   tag: 'v8.7.0'
   eksbuild: '5'
 volume-modifier-for-k8s:
-  tag: 'v0.9.6'
-  eksbuild: '7'
+  tag: 'v0.10.0'
+  eksbuild: '1'

@@ -49,4 +49,8 @@ export EBS_INSTALL_SNAPSHOT_CUSTOM_IMAGE="${REGISTRY}/snapshot-controller:${TAG_
 # Use a KOPS bucket specifically for the CSI components, as to not conflict
 # with any other clusters or E2E tests
 export KOPS_BUCKET="$(aws sts get-caller-identity --query Account --output text)-csi-components-e2e"
+# TODO: Remove after next driver release
+# Temporary workaround to allow tests to pass for volume-modifier-for-k8s before driver chart is updated
+yq -i ".sidecars.volumemodifier.additionalArgs=[\"--acknowledge-deprecation=true\"]" "${BASE_DIR}/../build/aws-ebs-csi-driver/charts/aws-ebs-csi-driver/values.yaml"
+# END TODO
 (cd "${BASE_DIR}/../build/aws-ebs-csi-driver" && make "${TEST}")
