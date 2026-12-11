@@ -16,14 +16,14 @@ The released images are hosted on the [`csi-components` ECR Public Registry](htt
 
 | Project | Latest Released Version | Image Pull URI |
 | ------------- | ------------- | ------------- |
-| [external-attacher](https://github.com/kubernetes-csi/external-attacher) | v4.13.0-eksbuild.6 | `public.ecr.aws/csi-components/csi-attacher:v4.13.0-eksbuild.6` |
-| [node-driver-registrar](https://github.com/kubernetes-csi/node-driver-registrar) | v2.18.0-eksbuild.6 | `public.ecr.aws/csi-components/csi-node-driver-registrar:v2.18.0-eksbuild.6` |
-| [external-provisioner](https://github.com/kubernetes-csi/external-provisioner) | v6.4.0-eksbuild.6 | `public.ecr.aws/csi-components/csi-provisioner:v6.4.0-eksbuild.6` |
-| [external-resizer](https://github.com/kubernetes-csi/external-resizer) | v2.3.0-eksbuild.6 | `public.ecr.aws/csi-components/csi-resizer:v2.3.0-eksbuild.6` |
-| [external-snapshotter](https://github.com/kubernetes-csi/external-snapshotter) | v8.7.0-eksbuild.5 | `public.ecr.aws/csi-components/csi-snapshotter:v8.7.0-eksbuild.5` |
-| [livenessprobe](https://github.com/kubernetes-csi/livenessprobe) | v2.20.0-eksbuild.6 | `public.ecr.aws/csi-components/livenessprobe:v2.20.0-eksbuild.6` |
-| [external-health-monitor](https://github.com/kubernetes-csi/external-health-monitor) | v0.19.0-eksbuild.6 | `public.ecr.aws/csi-components/csi-external-health-monitor-controller:v0.19.0-eksbuild.6` |
-| [snapshot-controller](https://github.com/kubernetes-csi/external-snapshotter) | v8.7.0-eksbuild.5 | `public.ecr.aws/csi-components/snapshot-controller:v8.7.0-eksbuild.5` |
+| [external-attacher](https://github.com/kubernetes-csi/external-attacher) | v4.13.1-eksbuild.1 | `public.ecr.aws/csi-components/csi-attacher:v4.13.1-eksbuild.1` |
+| [node-driver-registrar](https://github.com/kubernetes-csi/node-driver-registrar) | v2.18.1-eksbuild.1 | `public.ecr.aws/csi-components/csi-node-driver-registrar:v2.18.1-eksbuild.1` |
+| [external-provisioner](https://github.com/kubernetes-csi/external-provisioner) | v6.4.1-eksbuild.1 | `public.ecr.aws/csi-components/csi-provisioner:v6.4.1-eksbuild.1` |
+| [external-resizer](https://github.com/kubernetes-csi/external-resizer) | v2.3.1-eksbuild.1 | `public.ecr.aws/csi-components/csi-resizer:v2.3.1-eksbuild.1` |
+| [external-snapshotter](https://github.com/kubernetes-csi/external-snapshotter) | v8.7.1-eksbuild.1 | `public.ecr.aws/csi-components/csi-snapshotter:v8.7.1-eksbuild.1` |
+| [livenessprobe](https://github.com/kubernetes-csi/livenessprobe) | v2.20.1-eksbuild.1 | `public.ecr.aws/csi-components/livenessprobe:v2.20.1-eksbuild.1` |
+| [external-health-monitor](https://github.com/kubernetes-csi/external-health-monitor) | v0.19.0-eksbuild.7 | `public.ecr.aws/csi-components/csi-external-health-monitor-controller:v0.19.0-eksbuild.7` |
+| [snapshot-controller](https://github.com/kubernetes-csi/external-snapshotter) | v8.7.1-eksbuild.1 | `public.ecr.aws/csi-components/snapshot-controller:v8.7.1-eksbuild.1` |
 | [volume-modifier-for-k8s](https://github.com/awslabs/volume-modifier-for-k8s) | v0.10.0-eksbuild.1 | `public.ecr.aws/ebs-csi-driver/volume-modifier-for-k8s:v0.10.0-eksbuild.1` |
 
 ### Image Signing
@@ -33,9 +33,9 @@ Official AWS-published images in ECR Public from this repository are signed with
 Example verification of an image:
 
 ```
-$ cosign verify --key csi-components-images.pub public.ecr.aws/csi-components/csi-attacher:v4.13.0-eksbuild.6 >/dev/null
+$ cosign verify --key csi-components-images.pub public.ecr.aws/csi-components/csi-attacher:v4.13.1-eksbuild.1 >/dev/null
 
-Verification for public.ecr.aws/csi-components/csi-attacher:v4.13.0-eksbuild.6 --
+Verification for public.ecr.aws/csi-components/csi-attacher:v4.13.1-eksbuild.1 --
 The following checks were performed on each of these signatures:
   - The cosign claims were validated
   - Existence of the claims in the transparency log was verified offline
