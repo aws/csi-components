@@ -50,4 +50,5 @@ jobs:
           --enable-key-pairs-clean=true \
           --enable-vpc-endpoints-clean=true \
           --enable-dns-zone-clean=true \
+          --disable-cloudformation-termination-protection=true \
           --path=s3://janitor-csi-components-e2e/objs.json
